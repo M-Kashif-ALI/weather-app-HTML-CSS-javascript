@@ -1,4 +1,4 @@
-const apiKey = "f6709d38f3a900f76b352663285dfcf4"
+const apiKey = ""
 
 
 async function fetchWeatherData (city) {
