@@ -1,0 +1,189 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  background: rgb(228, 228, 228);
+  font-family: Arial, Helvetica, sans-serif;
+  height: 100vh;
+
+}
+
+.weather-app {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  box-shadow: 1px 19px 13px 4px rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+}
+
+
+.search-form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border-radius: 50rem;
+  margin: 20px 0px;
+}
+
+.search-btn {
+  background: rgb(95, 202, 244);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  color: white;
+  cursor: pointer;
+  font-size: 20px;
+  border-radius: 50rem;
+  outline: none;
+  border: none;
+  padding: 10px;
+  transition: .4s all;
+}
+
+.search-btn:hover {
+  background: rgb(0, 63, 87);
+}
+
+
+input[type= 'text'] {
+  border-radius: 50rem;
+  padding: 0px 10px;
+  width: 90%;
+  border: none;
+  height: 2rem;
+  font-size: 20px;
+  margin: 0px 20px;
+}
+
+input[type= 'text']:focus {
+  border:  none;
+  outline: none;
+}
+
+
+.main-info {
+  padding: 20px;
+  gap: 20px;
+  border: 2px solid navy;
+  background: white;
+  box-shadow: 0 0 10px rgba(0, 0, 128, 0.6);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.city-date-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.city {
+  color: rgb(39, 61, 157);
+  font-size: 2rem;
+
+}
+
+.date {
+  background: lightblue;
+  padding: 5px 10px;
+  border-radius: 50rem;
+}
+
+
+.temperature-info {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+
+
+.description {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.temperature {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+
+.temperature-info .description  i {
+  font-size: 2rem;
+  opacity: 0.8;
+}
+
+
+.temperature-info .description span {
+  font-size: 1.5rem;
+}
+
+
+.additional-info {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+
+.wind-info {
+  display: flex ;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.wind {
+  font-size: 16px;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: gray;
+}
+
+
+.wind-info i {
+  font-size: 30px;
+}
+
+
+.humidity-info {
+ display: flex ;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; 
+}
+
+.humidity {
+  font-size: 16px;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: gray;
+}
+
+
+.humidity-info i {
+  font-size: 30px;
+}
